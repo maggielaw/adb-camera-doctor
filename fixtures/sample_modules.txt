@@ -1,0 +1,5 @@
+synthetic_camsys_isp7.ko
+synthetic_imgsensor.ko
+synthetic_imgsys.ko
+synthetic_seninf.ko
+synthetic_unrelated_module.ko

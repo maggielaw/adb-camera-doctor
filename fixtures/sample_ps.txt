@@ -1,0 +1,5 @@
+USER           PID  PPID     VSZ    RSS WCHAN            ADDR S NAME
+root             1     0   10832   3120 0                   0 S init
+cameraserver  1234     1  456789  12345 0                   0 S cameraserver
+camerahal    2345     1  987654  54321 0                   0 S camerahalserver
+u0_a123       4321   900 1234567  98765 0                   0 S com.example.synthetic.camera

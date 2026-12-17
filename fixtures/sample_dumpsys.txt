@@ -1,0 +1,33 @@
+SYNTHETIC SAMPLE - invented for parser tests, not captured from a real device.
+
+Camera service status (synthetic):
+
+Number of camera devices: 3
+
+== Camera 0 ==
+Camera ID: 0
+  Facing: back
+  HAL version: 3.6
+  Orientation: 90
+  Flash available: true
+  Capabilities: BACKWARD_COMPATIBLE MANUAL_SENSOR
+  Focal lengths: [4.5]
+  Stream[0]: 1920x1080 format=IMPLEMENTATION_DEFINED
+  Stream[1]: 4000x3000 format=JPEG
+
+== Camera 1 ==
+Camera ID: 1
+  Facing: front
+  HAL version: 3.6
+  Orientation: 270
+  Flash available: false
+  Capabilities: BACKWARD_COMPATIBLE
+
+== Camera 2 ==
+Camera ID: 2
+  Facing: back
+  Device version: 3.5
+  Orientation: 90
+
+Active camera clients:
+  Client package: com.example.synthetic.camera, Camera ID: 0, PID: 4321, API level: 2
